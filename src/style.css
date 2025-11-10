@@ -1,0 +1,47 @@
+.html {
+    font-size: 62.5%;
+}
+
+.game {
+    display: flex;
+}
+
+.game-board {
+    margin-right: 16px;
+}
+
+.board-row {
+    display: flex;
+}
+
+.status {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+}
+
+.square {
+    --edge: 40px;
+    width: var(--edge);
+    height: var(--edge);
+    border: 1px solid #000;
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: middle;
+    line-height: var(--edge);
+    background-color: white;
+    cursor: default;
+}
+
+.square.highlight {
+    background-color: yellow;
+}
+
+.move-btn {
+    margin-left: 12px;
+    
+}
+
+ol {
+    padding-left: 16px;
+}
